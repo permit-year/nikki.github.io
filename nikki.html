@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>无限暖暖 官方下载攻略 | 最全安装指南</title>
+    <!-- 引入外部样式库 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+
+    <!-- 自定义样式配置 -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        warmn: {
+                            primary: '#FF6B8B', // 暖暖主色调（粉色）
+                            secondary: '#FFD1DC', // 浅粉色
+                            accent: '#FF9EBB',    // 强调色
+                            dark: '#333333',      // 文字深色
+                            light: '#F9F9F9',     // 背景浅色
+                        },
+                    },
+                    fontFamily: {
+                        sans: ['PingFang SC', 'Microsoft YaHei', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(255, 107, 139, 0.2);
+            }
+            .img-zoom {
+                transition: transform 0.3s ease;
+            }
+            .img-zoom:hover {
+                transform: scale(1.02);
+            }
+        }
+    </style>
+</head>
+<body class="bg-warmn-light">
+<header class="sticky top-0 z-50 bg-white/90 backdrop-blur-sm shadow-sm">
+    <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+        <div class="flex items-center gap-2">
+<!--            <i class="fa fa-heart text-warmn-primary text-2xl"></i>-->
+            <h1 class="text-xl font-bold text-warmn-primary">无限暖暖下载攻略</h1>
+        </div>
+        <nav>
+            <ul class="flex gap-4">
+                <li><a href="#download" class="text-warmn-dark hover:text-warmn-primary transition">下载步骤</a></li>
+                <li><a href="#notice" class="text-warmn-dark hover:text-warmn-primary transition">注意事项</a></li>
+                <li><a href="#faq" class="text-warmn-dark hover:text-warmn-primary transition">常见问题</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- 英雄区banner - 新增游戏宣传图 -->
+<section class="bg-gradient-to-r from-warmn-secondary to-warmn-accent py-16">
+    <div class="container mx-auto px-4 flex flex-col md:flex-row items-center gap-8">
+        <div class="md:w-1/2 text-center md:text-left">
+            <h2 class="text-[clamp(2rem,5vw,3.5rem)] font-bold text-white text-shadow mb-4">无限暖暖</h2>
+            <p class="text-[clamp(1rem,2vw,1.25rem)] text-white mb-8 max-w-2xl">
+                官方正版下载 | 全平台适配 | 安全无广告
+            </p>
+            <a href="#download" class="bg-white text-warmn-primary px-8 py-3 rounded-full font-bold hover:bg-warmn-dark hover:text-white transition-all shadow-lg inline-block">
+                立即查看下载攻略 <i class="fa fa-arrow-down ml-2"></i>
+            </a>
+        </div>
+        <!-- 游戏宣传图 - 使用占位图，可替换为官方图 -->
+        <div class="md:w-1/2 rounded-2xl overflow-hidden shadow-2xl img-zoom">
+            <img src="https://assets.papegames.com/resources/cdn/20251126/d094692eb6a593ab.jpg" alt="无限暖暖游戏宣传图" class="w-full h-auto object-cover">
+        </div>
+    </div>
+</section>
+
+<!-- 下载步骤区 - 新增步骤示意图 -->
+<section id="download" class="py-16 container mx-auto px-4">
+    <h3 class="text-3xl font-bold text-center mb-12 text-warmn-dark">
+        <span class="border-b-4 border-warmn-primary pb-2">下载安装步骤</span>
+    </h3>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- 步骤1 -->
+        <div class="bg-white rounded-2xl shadow-md p-6 card-hover">
+            <div class="w-16 h-16 bg-warmn-primary/10 rounded-full flex items-center justify-center mb-6 mx-auto">
+                <span class="text-2xl font-bold text-warmn-primary">01</span>
+            </div>
+            <!-- 步骤1配图 -->
+            <div class="mb-4 rounded-xl overflow-hidden">
+                <img src="https://assets.papegames.com/resources/cdn/20251118/62bb79bae6b8e74c.jpg" alt="选择下载平台" class="w-full h-auto">
+            </div>
+            <h4 class="text-xl font-bold text-center mb-4">选择对应平台</h4>
+            <ul class="space-y-3 text-gray-600">
+                <li class="flex items-start gap-2">
+                    <i class="fa fa-check-circle text-warmn-primary mt-1"></i>
+                    <span>iOS用户：App Store 搜索「无限暖暖」</span>
+                </li>
+                <li class="flex items-start gap-2">
+                    <i class="fa fa-check-circle text-warmn-primary mt-1"></i>
+                    <span>安卓用户：前往<a href="https://infinitynikki.nuanpaper.com/" target="_blank">官方网站</a>下载安装包</span>
+                </li>
+                <li class="flex items-start gap-2">
+                    <i class="fa fa-check-circle text-warmn-primary mt-1"></i>
+                    <span>PC用户：前往<a href="https://infinitynikki.nuanpaper.com/" target="_blank">官方网站</a>下载官方客户端安装程序</span>
+                </li>
+            </ul>
+        </div>
+
+        <!-- 步骤2 -->
+        <div class="bg-white rounded-2xl shadow-md p-6 card-hover">
+            <div class="w-16 h-16 bg-warmn-primary/10 rounded-full flex items-center justify-center mb-6 mx-auto">
+                <span class="text-2xl font-bold text-warmn-primary">02</span>
+            </div>
+            <!-- 步骤2配图 -->
+            <div class="mb-4 rounded-xl overflow-hidden">
+                <img src="https://assets.papegames.com/resources/cdn/20251118/8ef548af7076a1af.jpg" alt="验证官方渠道" class="w-full h-auto">
+            </div>
+            <h4 class="text-xl font-bold text-center mb-4">验证官方渠道</h4>
+            <ul class="space-y-3 text-gray-600">
+                <li class="flex items-start gap-2">
+                    <i class="fa fa-check-circle text-warmn-primary mt-1"></i>
+                    <span>确认下载链接为官方域名（.nuanpaper.com）</span>
+                </li>
+                <li class="flex items-start gap-2">
+                    <i class="fa fa-check-circle text-warmn-primary mt-1"></i>
+                    <span>核对应用签名，避免下载盗版</span>
+                </li>
+                <li class="flex items-start gap-2">
+                    <i class="fa fa-check-circle text-warmn-primary mt-1"></i>
+                    <span>安卓用户开启「允许未知来源安装」</span>
+                </li>
+            </ul>
+        </div>
+
+        <!-- 步骤3 -->
+        <div class="bg-white rounded-2xl shadow-md p-6 card-hover">
+            <div class="w-16 h-16 bg-warmn-primary/10 rounded-full flex items-center justify-center mb-6 mx-auto">
+                <span class="text-2xl font-bold text-warmn-primary">03</span>
+            </div>
+            <!-- 步骤3配图 -->
+            <div class="mb-4 rounded-xl overflow-hidden">
+                <img src="https://assets.papegames.com/resources/cdn/20251118/864e926f81c42a54.jpg" alt="安装并更新游戏" class="w-full h-auto">
+            </div>
+            <h4 class="text-xl font-bold text-center mb-4">安装并更新</h4>
+            <ul class="space-y-3 text-gray-600">
+                <li class="flex items-start gap-2">
+                    <i class="fa fa-check-circle text-warmn-primary mt-1"></i>
+                    <span>等待安装包下载完成，点击安装</span>
+                </li>
+                <li class="flex items-start gap-2">
+                    <i class="fa fa-check-circle text-warmn-primary mt-1"></i>
+                    <span>首次启动会自动下载资源文件</span>
+                </li>
+                <li class="flex items-start gap-2">
+                    <i class="fa fa-check-circle text-warmn-primary mt-1"></i>
+                    <span>登录账号即可进入游戏体验</span>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- 官方下载按钮 -->
+    <div class="mt-12 text-center">
+        <a  href="https://infinitynikki.nuanpaper.com/" target="_blank" class="inline-block bg-warmn-primary text-white px-10 py-4 rounded-full font-bold text-lg shadow-lg hover:bg-warmn-primary/90 transition-all">
+            <i class="fa fa-download mr-2"></i> 前往官方下载页面
+        </a>
+    </div>
+</section>
+
+<!-- 注意事项区 - 新增设备要求配图 -->
+<section id="notice" class="py-16 bg-warmn-secondary/30">
+    <div class="container mx-auto px-4">
+        <h3 class="text-3xl font-bold text-center mb-12 text-warmn-dark">
+            <span class="border-b-4 border-warmn-primary pb-2">下载注意事项</span>
+        </h3>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+            <div class="bg-white rounded-xl p-6 shadow-md">
+                <h4 class="flex items-center text-xl font-bold mb-4 text-warmn-primary">
+                    <i class="fa fa-exclamation-triangle mr-2"></i> 安全提示
+                </h4>
+                <ul class="space-y-2 text-gray-600">
+                    <li>❌ 切勿下载第三方修改版、破解版</li>
+                    <li>❌ 不要点击非官方的下载链接</li>
+                    <li>✅ 定期更新游戏至最新版本</li>
+                    <li>✅ 开启手机安全软件防护</li>
+                </ul>
+            </div>
+
+            <div class="bg-white rounded-xl p-6 shadow-md">
+                <h4 class="flex items-center text-xl font-bold mb-4 text-warmn-primary">
+                    <i class="fa fa-info-circle mr-2"></i> 设备要求
+                </h4>
+                <!-- 设备要求配图 -->
+                <div class="mb-3 rounded-xl overflow-hidden">
+                    <img src="https://picsum.photos/id/180/400/150" alt="设备配置参考" class="w-full h-auto">
+                </div>
+                <ul class="space-y-2 text-gray-600">
+                    <li>📱 安卓：Android 8.0 及以上，内存4GB+</li>
+                    <li>🍎 iOS：iOS 12.0 及以上，iPhone 8+ 及以上</li>
+                    <li>💻 PC：Windows 10 64位，显卡GTX 1050+</li>
+                    <li>💾 存储空间：至少预留20GB</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 常见问题区 -->
+<section id="faq" class="py-16 container mx-auto px-4">
+    <h3 class="text-3xl font-bold text-center mb-12 text-warmn-dark">
+        <span class="border-b-4 border-warmn-primary pb-2">常见问题解答</span>
+    </h3>
+
+    <div class="max-w-3xl mx-auto space-y-6">
+        <!-- FAQ项1 -->
+        <div class="bg-white rounded-xl shadow-md overflow-hidden">
+            <button class="w-full px-6 py-4 text-left font-bold flex justify-between items-center hover:bg-warmn-secondary/20 transition-all" onclick="toggleFaq(this)">
+                <span>下载速度慢怎么办？</span>
+                <i class="fa fa-chevron-down text-warmn-primary transition-transform"></i>
+            </button>
+            <div class="faq-content hidden px-6 py-4 bg-warmn-light rounded-b-xl text-gray-600">
+                1. 切换至稳定的Wi-Fi网络；2. 关闭其他占用带宽的应用；3. 清理手机存储空间；4. 重启路由器或手机；5. 尝试在非高峰时段下载。
+            </div>
+        </div>
+
+        <!-- FAQ项2 -->
+        <div class="bg-white rounded-xl shadow-md overflow-hidden">
+            <button class="w-full px-6 py-4 text-left font-bold flex justify-between items-center hover:bg-warmn-secondary/20 transition-all" onclick="toggleFaq(this)">
+                <span>安装失败提示解析包错误？</span>
+                <i class="fa fa-chevron-down text-warmn-primary transition-transform"></i>
+            </button>
+            <div class="faq-content hidden px-6 py-4 bg-warmn-light rounded-b-xl text-gray-600">
+                1. 检查安装包是否下载完整（重新下载）；2. 确认设备系统版本符合要求；3. 清理手机缓存后重试；4. 关闭安全软件后重新安装。
+            </div>
+        </div>
+
+        <!-- FAQ项3 -->
+        <div class="bg-white rounded-xl shadow-md overflow-hidden">
+            <button class="w-full px-6 py-4 text-left font-bold flex justify-between items-center hover:bg-warmn-secondary/20 transition-all" onclick="toggleFaq(this)">
+                <span>游戏启动后闪退如何解决？</span>
+                <i class="fa fa-chevron-down text-warmn-primary transition-transform"></i>
+            </button>
+            <div class="faq-content hidden px-6 py-4 bg-warmn-light rounded-b-xl text-gray-600">
+                1. 确认设备满足最低配置要求；2. 关闭后台其他应用释放内存；3. 更新手机系统至最新版本；4. 卸载重装游戏；5. 联系官方客服反馈问题。
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 页脚 -->
+<footer class="bg-warmn-dark text-white py-8">
+    <div class="container mx-auto px-4 text-center">
+        <p class="mb-4">© 2025 无限暖暖 官方下载攻略 | 本页面仅作指引，下载请以官方渠道为准</p>
+        <div class="flex justify-center gap-4 text-xl">
+            <a href="#" class="hover:text-warmn-primary transition"><i class="fa fa-weibo"></i></a>
+            <a href="#" class="hover:text-warmn-primary transition"><i class="fa fa-wechat"></i></a>
+            <a href="#" class="hover:text-warmn-primary transition"><i class="fa fa-qq"></i></a>
+        </div>
+    </div>
+</footer>
+
+<!-- 交互脚本 -->
+<script>
+    // FAQ展开/收起功能
+    function toggleFaq(button) {
+        const content = button.nextElementSibling;
+        const icon = button.querySelector('i');
+
+        // 切换显示状态
+        content.classList.toggle('hidden');
+        // 切换图标旋转
+        icon.classList.toggle('rotate-180');
+
+        // 关闭其他已展开的FAQ
+        document.querySelectorAll('.faq-content').forEach(item => {
+            if (item !== content && !item.classList.contains('hidden')) {
+                item.classList.add('hidden');
+                item.previousElementSibling.querySelector('i').classList.remove('rotate-180');
+            }
+        });
+    }
+
+    // 平滑滚动
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            document.querySelector(this.getAttribute('href')).scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+    });
+
+    // 导航栏滚动效果
+    window.addEventListener('scroll', function() {
+        const header = document.querySelector('header');
+        if (window.scrollY > 50) {
+            header.classList.add('shadow-md');
+            header.classList.remove('shadow-sm');
+        } else {
+            header.classList.remove('shadow-md');
+            header.classList.add('shadow-sm');
+        }
+    });
+</script>
+</body>
+</html>
